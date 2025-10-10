@@ -34,9 +34,9 @@ export const Home = () => {
 
 	return (
 		<div className="text-center mt-5">
-			<h1 className="display-4">Hello Rigo!!</h1>
+			<h1 className="display-4">Bienvenido a la pagina JWT-test🔒</h1>
 			<p className="lead">
-				<img src={rigoImageUrl} className="img-fluid rounded-circle mb-3" alt="Rigo Baby" />
+				<img src= "https://substackcdn.com/image/fetch/$s_!EQto!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52826dfe-e466-4d07-ad53-acdeef2d3625_1292x733.jpeg" className="img-fluid mb-4" alt="Rigo Baby" />
 			</p>
 			<div className="alert alert-info">
 				{store.message ? (

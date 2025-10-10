@@ -57,7 +57,7 @@ def login():
         if not user.is_active:
             return jsonify({"msg": "Usuario inactivo"}), 401
         
-        access_token = create_access_token(identity=user.id)
+        access_token = create_access_token(identity=str(user.id))
         
         return jsonify({
             "msg": "Login exitoso",
@@ -73,7 +73,7 @@ def login():
 @jwt_required() 
 def private():
     try:
-        current_user_id = get_jwt_identity()
+        current_user_id = int(get_jwt_identity())
         
         user = User.query.get(current_user_id)
         
